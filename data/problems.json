@@ -1,0 +1,4816 @@
+{
+  "topics": [
+    {
+      "name": "Mexanika",
+      "slug": "mexanika",
+      "order": 1,
+      "problems": [
+        {
+          "text": "Jism 0,5 m/s doimiy tezlik bilan 5 sekund davomida tekis harakatlandi. Jism bosib o'tgan yo'lni (metrda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "2.5",
+          "unit": "m",
+          "numeric_tolerance": 0.01,
+          "difficulty": 1,
+          "solution": "Tekis harakatda bosib o'tilgan yo'l S = v · t formula bilan hisoblanadi. Bu yerda v = 0,5 m/s va t = 5 s. Demak, S = 0,5 · 5 = 2,5 m.",
+          "choices": []
+        },
+        {
+          "text": "Quyidagilardan qaysi biri vektor kattalik hisoblanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Vektor kattalik ham son qiymatiga, ham yo'nalishga ega bo'ladi. Tezlik vektor kattalik, massa, vaqt va harorat esa skalyar kattaliklardir.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Massa",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Tezlik",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Vaqt",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Harorat",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) kuchning o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Nyuton",
+          "difficulty": 1,
+          "solution": "SI tizimida kuch birligi ingliz olimi Isaak Nyuton sharafiga Nyuton (N) deb nomlangan. 1 N = 1 kg·m/s².",
+          "choices": []
+        },
+        {
+          "text": "Reaktiv samolyot 10 s davomida tezligini 540 km/h dan 900 km/h gacha oshirdi. Samolyotning tezlanishi nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Tezliklarni m/s ga o'tkazamiz: v₁ = 540/3,6 = 150 m/s, v₂ = 900/3,6 = 250 m/s. Tezlanish a = (v₂ - v₁)/t = (250 - 150)/10 = 10 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "36 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "10 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "15 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "25 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Jism x = 2t² + 3t + 10 (m) qonun bo'yicha harakatlanadi. t = 2 s vaqt momentida jismning oniy tezligi qanday?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Oniy tezlik koordinatadan vaqt bo'yicha olingan hosilaga teng: v(t) = dx/dt = 4t + 3. t = 2 s da v(2) = 4·2 + 3 = 11 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "11 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "8 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "14 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "24 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Moddiy nuqta koordinatasi x = -20 + 5t - 0,2t² (m) ko'rinishda berilgan. Tezlik tenglamasini ko'rsating.",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 1,
+          "solution": "Tezlik tenglamasi koordinatadan vaqt bo'yicha hosila olish orqali topiladi: v(t) = dx/dt = 5 - 0,4t.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "v = 5 - 0,2t",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "v = -20 + 5t",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "v = 5 - 0,4t",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "v = 5 + 0,4t",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Avtomobil yo'lning birinchi yarmini 80 km/h, ikkinchi yarmini 40 km/h tezlik bilan bosib o'tdi. O'rtacha tezlikni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Yo'lning teng ikki qismida o'rtacha tezlik: v_o'rt = 2·v₁·v₂ / (v₁ + v₂) = 2·80·40 / (80 + 40) = 6400 / 120 ≈ 53,3 km/h.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "60 km/h",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "53,3 km/h",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "50 km/h",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "48 km/h",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ikkita poyezd 54 km/h va 36 km/h tezlik bilan bir-biriga yaqinlashmoqda. Birinchi poyezddagi yo'lovchi ikkinchi poyezd uning yonidan 10 s da o'tganini ko'rdi. Ikkinchi poyezd uzunligini toping.",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Nisbiy tezlik v_nis = 54 + 36 = 90 km/h = 25 m/s. Ikkinchi poyezd uzunligi L = v_nis · t = 25 · 10 = 250 m.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "150 m",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "200 m",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "250 m",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "300 m",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqtaning to'g'ri chiziq bo'ylab harakati x = 2t - 0,5t² (m) tenglama bilan berilgan. Harakat boshlangandan qancha vaqt o'tgach nuqta to'xtaydi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Nuqta to'xtaganda tezlik v = dx/dt = 0 bo'ladi. v(t) = 2 - t = 0, bundan t = 2 s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1 s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "2 s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "4 s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "0,5 s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Egri chiziqli harakatda tezlanishning normal tashkil etuvchisi (a_n = v²/R) nimani tavsiflaydi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Tangensial tezlanish (a_τ) tezlik modulining o'zgarishini, normal (markazga intilma) tezlanish (a_n = v²/R) esa tezlik vektorining yo'nalishi o'zgarishini tavsiflaydi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Tezlik modulining o'zgarishini",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Tezlik yo'nalishining o'zgarishini",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Burchak tezlanishni",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Impulsning saqlanishini",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gorizontga α burchak ostida v₀ boshlang'ich tezlik bilan otilgan jismning maksimal ko'tarilish balandligi qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Vertikal tashkil etuvchi v₀y = v₀·sinα bo'lib, eng yuqori nuqtada v_y = 0. Shuning uchun h_max = v₀y² / (2g) = v₀²·sin²α / (2g).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "h_max = v₀²·sin²α / (2g)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "h_max = v₀²·sin(2α) / g",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "h_max = v₀·sinα / g",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "h_max = v₀²·cos²α / (2g)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massasi 4 kg bo'lgan jism 5 m/s² tezlanish bilan arqon yordamida vertikal yuqoriga ko'tarilmoqda (g = 10 m/s²). Arqonning taranglik kuchini toping.",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Nyutonning ikkinchi qonuniga ko'ra T - mg = ma, bundan T = m(g + a) = 4·(10 + 5) = 60 N.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "20 N",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "40 N",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "60 N",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "80 N",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Galileyning nisbiylik prinsipiga ko'ra mexanika qonunlari qanday sanoq sistemalarida bir xil ko'rinishga ega bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Galiley nisbiylik prinsipiga binoan mexanikaning barcha qonunlari barcha inersial sanoq sistemalarida bir xil (invariant) bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Faqat tinch turgan sanoq sistemalarida",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Barcha inersial sanoq sistemalarida",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Faqat Yer bilan bog'langan sistemada",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Ixtiyoriy tezlanuvchan sistemalarda",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Jism gorizontal tekislikda 900 km/h tezlik bilan 5 km radiusli aylana bo'ylab tekis harakat qilmoqda. Uning markazga intilma tezlanishi qanday?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Tezlik v = 900 km/h = 250 m/s, radius R = 5000 m. Markazga intilma tezlanish a_n = v² / R = 250² / 5000 = 12,5 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "5 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "10 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "12,5 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "25 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "G'ildirakning burilish burchagi φ = A + 2t + t³ (rad) tenglama bilan berilgan. Harakat boshlangandan t = 2 s o'tgach burchak tezlik ω nimaga teng bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Burchak tezlik ω = dφ/dt = 2 + 3t². t = 2 s da ω = 2 + 3·(2²) = 2 + 12 = 14 rad/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10 rad/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "12 rad/s",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "14 rad/s",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "16 rad/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "G'ildirak φ = 2t + t³ (rad) qonun bilan aylanmoqda. Harakat boshlangandan t = 2 s o'tgach uning burchak tezlanishi ε qanday bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Burchak tezlik ω = 2 + 3t², burchak tezlanish esa ε = dω/dt = 6t. t = 2 s da ε = 6·2 = 12 rad/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "6 rad/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "12 rad/s²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "14 rad/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "24 rad/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tinch holatdan tekis tezlanuvchan aylanayotgan g'ildirak N = 10 marta aylangandan so'ng ω = 20 rad/s burchak tezlikka erishdi. Burchak tezlanish ε ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "φ = 2πN va ω² = 2εφ bo'lgani uchun ε = ω² / (4πN) = 20² / (4·3,14·10) ≈ 3,18 ≈ 3,2 rad/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1,6 rad/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "3,2 rad/s²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "6,4 rad/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2,0 rad/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Qattiq jismning qo'zg'almas o'q atrofidagi aylanma harakat dinamikasining asosiy tenglamasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Aylanma harakat dinamikasining asosiy tenglamasiga ko'ra tashqi kuchlar momenti jismning inersiya momenti va burchak tezlanishi ko'paytmasiga teng: M = I·ε.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "F = ma",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "M = I·ε",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "L = I·ε",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "M = I·ω²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massasi m va radiusi R bo'lgan yupqa devorli halqa (g'ovak silindr) ning markazidan tekisligiga perpendikulyar o'tuvchi o'qqa nisbatan inersiya momenti nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Halqaning barcha nuqtalari o'qdan R masofada joylashgani uchun uning inersiya momenti I = mR² ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "mR² / 2",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "mR²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2mR² / 5",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "mR² / 12",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ixtiyoriy o'qqa nisbatan qattiq jismning inersiya momentini topishda qo'llaniladigan Shteyner teoremasi formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Shteyner teoremasiga ko'ra, massa markazidan d masofada unga parallel o'tuvchi o'qqa nisbatan inersiya momenti I = I₀ + md² ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "I = I₀ + md²",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "I = I₀ - md²",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "I = I₀ + mv²/2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "I = mR² / 2",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massasi 2 kg, tezligi 300 m/s bo'lgan o'q tinch turgan 100 kg massali qumli nishonga tegib, uning ichida qoldi. Nishon qanday tezlik oladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Impulsning saqlanish qonuniga ko'ra m₁v₁ = (m₁ + m₂)v. Bundan v = (2·300) / (2 + 100) = 600 / 102 ≈ 5,88 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "6,0 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "5,88 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "3,0 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,5 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massasi 60 kg bo'lgan odam g'ildirakli 40 kg massali taxtada taxtaga nisbatan 1 m/s tezlik bilan yura boshladi. Taxta polga nisbatan qanday tezlik bilan harakatlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "Sistema tinch holatda bo'lgani uchun m₁(v_nis - u) = m₂u, ya'ni 60·(1 - u) = 40·u. Bundan 100u = 60, u = 0,6 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,4 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,6 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "1,0 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,5 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Jism bosib o'tgan yo'li S = 2t - 3t² + 4t³ (m) tenglama bilan berilgan. Harakat boshlangandan 2 s o'tgach jismning tezligi qanday bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Tezlik v(t) = dS/dt = 2 - 6t + 12t². t = 2 s da v(2) = 2 - 6·2 + 12·4 = 2 - 12 + 48 = 38 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "26 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "38 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "42 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "14 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Jism x = 2t - 3t² + 4t³ (m) qonun bo'yicha to'g'ri chiziq bo'ylab harakatlanmoqda. t = 2 s momentda tezlanish qanday?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "v(t) = 2 - 6t + 12t², tezlanish a(t) = dv/dt = -6 + 24t. t = 2 s da a(2) = -6 + 48 = 42 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "42 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "24 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "38 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "18 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Uzunligi 120 m bo'lgan poyezd parallel yo'lda 9 km/h tezlik bilan bir yo'nalishda ketayotgan velosipedchini 6 s da quvib o'tdi. Poyezdning tezligini toping.",
+          "answer_type": "choice",
+          "correct_answer": "D",
+          "difficulty": 3,
+          "solution": "Nisbiy tezlik v_p - v_v = 120 / 6 = 20 m/s. Velosipedchi tezligi v_v = 9/3,6 = 2,5 m/s. Bir yo'nalishda quvib o'tilganda v_p = 20 + 2,5 = 22,5 m/s = 81 km/h.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "54 km/h",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "63 km/h",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "72 km/h",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "81 km/h",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "text": "Moddiy nuqtaning harakati x = (4t - 0,05t²) cm tenglama bilan berilgan. Nuqta tezligi nolga teng bo'lgan momentda uning koordinatasi x ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "v(t) = 4 - 0,1t = 0 => t = 40 s. Bu momentda x(40) = 4·40 - 0,05·40² = 160 - 80 = 80 cm.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "40 cm",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "80 cm",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "160 cm",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "20 cm",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Jism gorizontga 60° burchak ostida 14 m/s tezlik bilan otildi (g = 9,8 m/s²). Trayektoriyaning eng yuqori nuqtasida egrilik radiusi qanday?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "Eng yuqori nuqtada tezlik faqat gorizontal v_x = v₀·cos60° = 14·0,5 = 7 m/s va a_n = g = 9,8 m/s². R = v_x² / g = 49 / 9,8 = 5 m.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2,5 m",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "5,0 m",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "10,0 m",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "15,0 m",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gorizontga α burchak ostida otilgan jismning maksimal ko'tarilish balandligi uchish uzoqligiga teng bo'lishi uchun tg(α) nimaga teng bo'lishi kerak?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 3,
+          "solution": "h_max = v₀²sin²α/(2g), S = v₀²sin(2α)/g = 2v₀²sinα·cosα/g. h_max = S shartidan sin²α/(2g) = 2sinα·cosα/g => tg α = 4.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "tg α = 1",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "tg α = 2",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "tg α = 4",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "tg α = 0,5",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massalari 1 kg va 4 kg bo'lgan ikki brusok ip bilan bog'lanib, silliq gorizontal stolda yotibdi. Ikkinchi brusok orqali birinchiga gorizontal 10 N kuch ta'sir etsa, tizim tezlanishi qanday?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Ishqalanish bo'lmaganda tizimning umumiy massasi m = 1 + 4 = 5 kg. Tezlanish a = F / m = 10 / 5 = 2 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "2 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2,5 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "10 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Liftning yo'lovchilar bilan og'irligi 8·10³ N (g = 10 m/s²). Lift trosining tarangligi 1,2·10⁴ N ga teng bo'lsa, liftning tezlanishi va yo'nalishini toping.",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Lift massasi m = P/g = 8000/10 = 800 kg. T > mg bo'lgani uchun lift yuqoriga tezlanadi: a = (T - mg)/m = (12000 - 8000)/800 = 5 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "5 m/s², yuqoriga",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "5 m/s², pastga",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "15 m/s², yuqoriga",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2 m/s², pastga",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir jinsli yaxlit silindr (yoki disk, massasi m, radiusi R) ning o'z simmetriya o'qiga nisbatan inersiya momenti nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Massasi m, radiusi R bo'lgan bir jinsli yaxlit disk yoki silindrning simmetriya o'qiga nisbatan inersiya momenti I = mR² / 2 ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "mR²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "mR² / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2mR² / 5",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "mR² / 3",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir jinsli shar (massasi m, radiusi R) ning markazidan o'tuvchi o'qqa nisbatan inersiya momenti qaysi formula bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Bir jinsli yaxlit sharning markaziy o'qqa nisbatan inersiya momenti I = (2/5)mR² ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2mR² / 5",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "mR² / 2",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "mR²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "mR² / 12",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Uzunligi l va massasi m bo'lgan bir jinsli ingichka sterjenning markazidan o'ziga perpendikulyar o'tuvchi o'qqa nisbatan inersiya momenti nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Ingichka bir jinsli sterjenning o'rtasidan perpendikulyar o'tuvchi o'qqa nisbatan inersiya momenti I = ml² / 12 (uchidan o'tsa ml² / 3).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ml² / 3",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "ml² / 12",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "ml² / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ml²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Aylanayotgan qattiq jismning kinetik energiyasi (inersiya momenti I, burchak tezligi ω) qaysi formula bilan ifodalanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Qo'zg'almas o'q atrofida aylanayotgan jismning kinetik energiyasi ilgarilanma harakatdagiga o'xshash: E_k = I·ω² / 2.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "E_k = I·ω",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "E_k = I·ω² / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "E_k = I²·ω / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "E_k = I·ε / 2",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Impuls momenti (harakat miqdori momenti) L qattiq jismning inersiya momenti I va burchak tezligi ω orqali qanday ifodalanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Aylanayotgan jismning impuls momenti L = I · ω bo'lib, tashqi kuchlar momenti nol bo'lganda saqlanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "L = I / ω",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "L = I · ω",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "L = I · ω²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "L = I · ε",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "400 m/s tezlik bilan uchayotgan snaryad ikkiga bo'lindi. Massasining 40% ini tashkil etuvchi kichik bo'lak 150 m/s tezlik bilan orqaga uchdi. Katta bo'lakning tezligi qanday?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "m·v = -0,4m·u₁ + 0,6m·u₂ => 400 = -0,4·150 + 0,6·u₂ => 460 = 0,6·u₂ => u₂ ≈ 766,7 ≈ 767 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "567 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "767 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "667 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "450 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ikki jismning absolyut noelastik to'qnashuvida qaysi fizik kattalik saqlanadi, qaysi biri kamayadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Yopiq sistemada har qanday to'qnashuvda impuls saqlanadi. Noelastik to'qnashuvda mexanik energiyaning bir qismi ichki (issiqlik) energiyaga aylanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Impuls saqlanadi, mexanik energiya kamayadi",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Mexanik energiya saqlanadi, impuls kamayadi",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Ikkalasi ham saqlanadi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Ikkalasi ham nolga teng bo'ladi",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Butun olam tortishish qonuniga ko'ra m₁ va m₂ massali ikki nuqta orasidagi tortishish kuchi masofa r ga qanday bog'liq?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Butun olam tortishish qonuni F = G·m₁·m₂ / r² bo'lib, kuch jismlar orasidagi masofaning kvadratiga teskari proporsional.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Masofaga teskari proporsional",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Masofaning kvadratiga teskari proporsional",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Masofaga to'g'ri proporsional",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Masofaga bog'liq emas",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqtaning to'g'ri chiziqli harakati S = 2t³ - 10t² + 8 (m) tenglama bilan berilgan. t = 4 s momentida jismning tezligini (m/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "16",
+          "unit": "m/s",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Tezlik v(t) = dS/dt = 6t² - 20t. t = 4 s da v(4) = 6·16 - 20·4 = 96 - 80 = 16 m/s.",
+          "choices": []
+        },
+        {
+          "text": "Nuqtaning to'g'ri chiziqli harakati S = 2t³ - 10t² + 8 (m) tenglama bilan berilgan. t = 4 s momentida jismning tezlanishini (m/s² da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "28",
+          "unit": "m/s²",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "v(t) = 6t² - 20t, tezlanish a(t) = dv/dt = 12t - 20. t = 4 s da a(4) = 12·4 - 20 = 28 m/s².",
+          "choices": []
+        },
+        {
+          "text": "10 N o'zgarmas kuch ta'sirida jism S = -Bt + Ct² (m) tenglama bilan harakatlanmoqda, bu yerda C = 1 m/s². Jismning massasini (kg da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "5",
+          "unit": "kg",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Tezlanish a = d²S/dt² = 2C = 2 m/s². Nyutonning 2-qonunidan m = F / a = 10 / 2 = 5 kg.",
+          "choices": []
+        },
+        {
+          "text": "Massasi 0,4 kg bo'lgan jism tik yuqoriga 30 m/s boshlang'ich tezlik bilan otildi va eng yuqori nuqtaga 2,5 s da yetdi. Ko'tarilishdagi o'rtacha havo qarshilik kuchini (N da) toping (g = 10 m/s²).",
+          "answer_type": "numeric",
+          "correct_answer": "0.8",
+          "unit": "N",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "O'rtacha sekinlanish a = v₀/t = 30/2,5 = 12 m/s². Nyuton qonunidan mg + F_qar = ma => F_qar = m(a - g) = 0,4·(12 - 10) = 0,8 N.",
+          "choices": []
+        },
+        {
+          "text": "Radiusi R = 0,1 m bo'lgan g'ildirak φ = A + 2t + t³ (rad) qonun bilan aylanmoqda. t = 2 s o'tgach g'ildirak gardishidagi nuqtalarning chiziqli tezligini (m/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "1.4",
+          "unit": "m/s",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Burchak tezlik ω(2) = 2 + 3·2² = 14 rad/s. Chiziqli tezlik v = ω·R = 14 · 0,1 = 1,4 m/s.",
+          "choices": []
+        },
+        {
+          "text": "Prujinali taroziga vaznsiz blok osilib, undan o'tkazilgan shnur uchlariga 1,5 kg va 3 kg yuklar osilgan (g = 10 m/s²). Yuklar harakati paytida prujinali tarozining ko'rsatishini (N da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "40",
+          "unit": "N",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "Ip tarangligi T = 2m₁m₂g / (m₁ + m₂) = 2·1,5·3·10 / 4,5 = 20 N. Taroziga ikkita ip tortgani uchun ko'rsatish F = 2T = 40 N.",
+          "choices": []
+        },
+        {
+          "text": "Nuqta aylanish o'qidan R = 4 m masofada φ = 10 - 2t + t² (rad) qonun bilan aylanmoqda. t = 2 s momentida nuqtaning tangensial tezlanishini (m/s² da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "8",
+          "unit": "m/s²",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Burchak tezlanish ε = d²φ/dt² = 2 rad/s². Tangensial tezlanish a_τ = ε·R = 2 · 4 = 8 m/s².",
+          "choices": []
+        },
+        {
+          "text": "Jism x = 5t - 0,25t² (m) qonunga muvofiq harakat qilmoqda. Dastlabki 4 s ichida jism bosib o'tgan yo'lni (metrda) aniqlang.",
+          "answer_type": "numeric",
+          "correct_answer": "16",
+          "unit": "m",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Tezlik v(t) = 5 - 0,5t bo'lib, 0 <= t <= 4 s oralig'ida ishorasi o'zgarmaydi (v >= 3 m/s). Shuning uchun S = x(4) - x(0) = 5·4 - 0,25·4² = 20 - 4 = 16 m.",
+          "choices": []
+        },
+        {
+          "text": "Nuqta 15 s davomida 5 m/s, keyin 10 s davomida 8 m/s va oxirgi 6 s davomida 20 m/s tezlik bilan harakatlandi. Nuqtaning o'rtacha tezligini (m/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "8.87",
+          "unit": "m/s",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "Umumiy yo'l S = 15·5 + 10·8 + 6·20 = 275 m. Umumiy vaqt t = 15 + 10 + 6 = 31 s. O'rtacha tezlik v_o'rt = 275 / 31 ≈ 8,87 m/s.",
+          "choices": []
+        },
+        {
+          "text": "Raketadan 500 m/s nisbiy tezlik bilan har sekundda 10 kg gaz otilib chiqsa, raketaga ta'sir etuvchi reaktiv kuchni (kN da) aniqlang.",
+          "answer_type": "numeric",
+          "correct_answer": "5",
+          "unit": "kN",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Reaktiv kuch F = v_gaz · (dm/dt) = 500 · 10 = 5000 N = 5 kN.",
+          "choices": []
+        },
+        {
+          "text": "Massasi 120 kg va uzunligi 3 m bo'lgan tinch turgan qayiqning bir uchidan ikkinchi uchiga 60 kg massali odam yurib o'tdi. Qayiq necha metrga siljiydi (suv qarshiligi hisobga olinmasin)?",
+          "answer_type": "numeric",
+          "correct_answer": "1",
+          "unit": "m",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "Sistema massa markazi o'zgarmas qoladi: S = m_o · L / (m_q + m_o) = 60 · 3 / (120 + 60) = 1 m.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) mexanik ish va energiyaning o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Joul",
+          "difficulty": 1,
+          "solution": "SI tizimida ish va energiya birligi ingliz fizigi Jeyms Joul sharafiga Joul (J) deb nomlangan. 1 J = 1 N·m.",
+          "choices": []
+        },
+        {
+          "text": "Yopiq mexanik tizimda tashqi kuchlar ta'sir etmaganda qaysi fundamental fizik kattalik o'zgarmas (saqlanib) qoladi?",
+          "answer_type": "text",
+          "correct_answer": "Impuls",
+          "difficulty": 1,
+          "solution": "Yopiq tizimga tashqi kuchlar ta'sir qilmasa (F_tash = 0), tizimning to'liq impulsi o'zgarmas qoladi — bu impulsning saqlanish qonunidir.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) mexanik quvvatning o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Vatt",
+          "difficulty": 1,
+          "solution": "SI tizimida quvvat birligi shotland ixtirochisi Jeyms Vatt sharafiga Vatt (W) deb nomlangan. 1 W = 1 J/s.",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "Molekulyar fizika va termodinamika",
+      "slug": "molekulyar-fizika",
+      "order": 2,
+      "problems": [
+        {
+          "text": "Ideal gaz holatini tavsiflovchi Mendeleyev–Klapeyron tenglamasi qaysi javobda to'g'ri ko'rsatilgan?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Ideal gazning holat tenglamasi (Mendeleyev–Klapeyron tenglamasi): pV = νRT = (m/M)RT, bu yerda M — molyar massa, R — universal gaz doimiysi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "pV = (m/M)RT",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "p/V = mRT",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "pV = nRT / M",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "pT = (m/M)RV",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ideal gaz molekulyar-kinetik nazariyasining asosiy tenglamasi (bosim va o'rtacha kinetik energiya orasidagi bog'lanish) qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "MKT ning asosiy tenglamasiga ko'ra gaz bosimi birlik hajmdagi molekulalar soni va ularning ilgarilanma harakati o'rtacha kinetik energiyasi orqali p = (2/3)n<E_k> bilan ifodalanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "p = (1/3)n·<E_k>",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "p = (2/3)n·<E_k>",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "p = (3/2)n·<E_k>",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "p = n·<E_k>",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir atomli ideal gazning ichki energiyasi U qaysi formula bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Bir atomli gaz molekulasi faqat 3 ta ilgarilanma erkinlik darajasiga ega (i = 3), shu bois U = (i/2)νRT = (3/2)νRT.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "U = (1/2)νRT",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "U = (3/2)νRT",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "U = (5/2)νRT",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "U = 3νRT",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Qattiq bog'lanishli ikki atomli gaz molekulasining erkinlik darajasi soni i nechaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Ikki atomli qattiq molekulada 3 ta ilgarilanma va 2 ta aylanma harakat erkinlik darajasi mavjud, jami i = 5.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "i = 3",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "i = 5",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "i = 6",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "i = 7",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "O'zgarmas bosim va o'zgarmas hajmdagi molyar issiqlik sig'imlarini bog'lovchi Mayer tenglamasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Mayer tenglamasiga ko'ra 1 mol ideal gazni o'zgarmas bosimda 1 K ga isitishda qo'shimcha kengayish ishi bajarilgani uchun C_p = C_v + R, ya'ni C_p - C_v = R.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "C_p - C_v = R",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "C_p + C_v = R",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "C_p / C_v = R",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "C_v - C_p = R",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Termodinamikaning birinchi qonuni qaysi tenglama bilan ifodalanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Termodinamikaning birinchi qonuni (energiya saqlanish qonuni): tizimga berilgan issiqlik miqdori uning ichki energiyasini o'zgartirishga va tashqi kuchlarga qarshi ish bajarishga sarflanadi: Q = ΔU + A.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Q = ΔU + A",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Q = ΔU - A",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "A = Q + ΔU",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ΔS = Q / T",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ideal gazning izotermik jarayonida (T = const) gazga berilgan issiqlik miqdori Q nimaga sarflanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Izotermik jarayonda harorat o'zgarmagani uchun ideal gazning ichki energiyasi o'zgarmaydi (ΔU = 0). Shu sababli Q = A.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Faqat ichki energiyani oshirishga",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "To'liq tashqi ish bajarishga (Q = A)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Issiqlik ajralmaydi ham, ish ham bajarilmaydi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Gaz bosimini o'zgarmas saqlashga",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Izoxorik jarayonda (V = const) ideal gaz tomonidan bajarilgan ish nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 1,
+          "solution": "Izoxorik jarayonda hajm o'zgarmaydi (ΔV = 0), shuning uchun gazning kengayish ishi nolga teng: A = 0.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "A = pΔV",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "A = νRT",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "A = 0",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "A = ΔU",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tashqi muhit bilan issiqlik almashinuvisiz (Q = 0) sodir bo'ladigan jarayon qanday ataladi?",
+          "answer_type": "choice",
+          "correct_answer": "D",
+          "difficulty": 1,
+          "solution": "Tashqi muhit bilan issiqlik almashmaydigan (Q = 0) jarayon adiabatik jarayon deyiladi va Puasson tenglamasi (pV^γ = const) bilan tavsiflanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Izobarik",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Izoxorik",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Izotermik",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Adiabatik",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "text": "Isitkich harorati T₁ va sovutkich harorati T₂ bo'lgan ideal Karno siklining FIK formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Karno siklining foydali ish koeffitsienti faqat isitkich va sovutkichning absolyut haroratlariga bog'liq: η = (T₁ - T₂)/T₁ = 1 - T₂/T₁.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "η = 1 - T₂ / T₁",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "η = 1 - T₁ / T₂",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "η = T₂ / T₁",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "η = (T₁ + T₂) / T₁",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "SI tizimida entropiya o'zgarishi (ΔS = ∫ dQ/T) ning o'lchov birligi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Entropiya o'zgarishi issiqlik miqdorining absolyut haroratga nisbati bilan aniqlangani uchun uning SI birligi J/K dir.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "J·K",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "J / K",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "J / mol",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "W / K",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Universal gaz doimiysi R, Bolsman doimiysi k va Avogadro soni N_A orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Bolsman doimiysi k = R / N_A ga teng, shuning uchun R = k · N_A ≈ 8,31 J/(mol·K).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "R = k / N_A",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "R = k · N_A",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "k = R · N_A",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "N_A = R · k",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan gazlar aralashmasining umumiy bosimi parsial bosimlar yig'indisiga teng ekanini ifodalovchi qonun qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Dalton qonuniga ko'ra ideal gazlar aralashmasining bosimi aralashmani tashkil etuvchi gazlarning parsial bosimlari yig'indisiga teng: p = p₁ + p₂ + ...",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Boyl–Mariott qonuni",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Dalton qonuni",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Gey-Lyussak qonuni",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Sharl qonuni",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gaz molekulalarining o'rtacha erkin yugurish yo'li <λ> gaz konsentratsiyasi n ga qanday bog'liq?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "O'rtacha erkin yugurish yo'li <λ> = 1 / (√2 · π · d² · n) formula bilan topiladi, ya'ni konsentratsiya n ga teskari proporsional.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "To'g'ri proporsional (<λ> ~ n)",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Teskari proporsional (<λ> ~ 1/n)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Kvadratiga teskari (<λ> ~ 1/n²)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Konsentratsiyaga bog'liq emas",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gazlarda diffuziya koeffitsiyenti D, o'rtacha arifmetik tezlik <v> va o'rtacha erkin yugurish yo'li <λ> orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Ko'chish hodisalari nazariyasiga ko'ra diffuziya koeffitsiyenti D = (1/3)<v><λ>, ichki ishqalanish koeffitsiyenti esa η = (1/3)ρ<v><λ> ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "D = (1/3)<v><λ>",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "D = (1/3)ρ<v><λ>",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "D = <v> / <λ>",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "D = 3<v><λ>",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Havoni massa jihatdan 1 bo'lak kislorod (M₁ = 0,032 kg/mol) va 3 bo'lak azotdan (M₂ = 0,028 kg/mol) iborat deb hisoblab, havoning molyar massasini toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "M_ar = (m₁ + m₂) / (m₁/M₁ + m₂/M₂) = 4·M₁·M₂ / (3·M₁ + M₂) ≈ 0,0289 ≈ 0,029 kg/mol.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,025 kg/mol",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,029 kg/mol",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "0,030 kg/mol",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "0,031 kg/mol",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Azot o'zgarmas p = 100 kPa bosimda qizdirilganda uning hajmi ΔV = 1,5 m³ ga ortdi. Kengayishda bajarilgan ish nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Izobarik kengayishda bajarilgan ish A = p·ΔV = 10⁵ Pa · 1,5 m³ = 1,5·10⁵ J = 150 kJ.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "15 kJ",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "150 kJ",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "66,7 kJ",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,5 MJ",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gazni o'zgarmas bosimda 1 K ga qizdirilganda uning hajmi boshlang'ich hajmining 1/300 qismiga ortdi. Gazning boshlang'ich haroratini aniqlang.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Gey-Lyussak qonuniga ko'ra ΔV / V₁ = ΔT / T₁. Shartga ko'ra 1/300 = 1 / T₁, demak T₁ = 300 K.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "273 K",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "300 K",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "373 K",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "150 K",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ballonda p₀ = 10 MPa bosimda m = 10 kg gaz joylashgan. Harorat o'zgarmagan holda bosim p = 2,5 MPa bo'lib qolishi uchun ballondan qancha gaz chiqarish kerak?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "V va T o'zgarmas bo'lganda m / m₀ = p / p₀ = 2,5 / 10 = 0,25. Qolgan gaz 2,5 kg, chiqarilgan gaz esa Δm = 10 - 2,5 = 7,5 kg.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2,5 kg",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "5,0 kg",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "7,5 kg",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "8,0 kg",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Izotermik jarayonda gaz bosimi 10³ Pa bo'lganda molekula 1 s da z₁ = 3·10⁹ marta to'qnashadi. Bosim 2 marta oshirilsa (T = const), 1 s dagi to'qnashuvlar soni qanday o'zgaradi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "T = const da z = <v>/<λ> ~ n ~ p. Demak, bosim 2 marta oshganda molekulalarning 1 s dagi to'qnashuvlar soni ham 2 marta ortadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 marta kamayadi",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "2 marta ortadi",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "4 marta ortadi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "O'zgarmaydi",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ko'l tubidan sirtiga ko'tarilayotgan havo pufakchasining hajmi 3 marta ortdi (harorat o'zgarmas, p₀ = 10⁵ Pa, ρ = 1000 kg/m³, g = 10 m/s²). Ko'l chuqurligini toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Boyl-Mariott qonunidan (p₀ + ρgh)·V₁ = p₀·3V₁ => ρgh = 2p₀ => h = 2·10⁵ / (1000·10) = 20 m.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10 m",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "20 m",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "30 m",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "40 m",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Og'zi ochiq V = 0,4 dm³ kolba t₁ = 127 °C gacha qizdirilgan. Kolba t₂ = 27 °C gacha sovutilganda uning ichiga qancha suv kiradi (bosim o'zgarmas)?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "T₁ = 400 K, T₂ = 300 K. Havo hajmi V₂ = V₁·(T₂/T₁) = 0,4·(300/400) = 0,3 dm³ gacha kamayadi. Kirgan suv ΔV = 0,4 - 0,3 = 0,1 dm³.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,1 dm³",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "0,2 dm³",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "0,3 dm³",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "0,05 dm³",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Porshenli nasos har bir damlashda atmosferadan V₀ = 60 cm³ havoni so'radi (p₀ = 0,1 MPa). V = 2 dm³ shina bosimini Δp = 0,15 MPa ga oshirish uchun necha marta damlash kerak?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "Izotermik siqilishda Δp·V = N·p₀·V₀ => N = (0,15·10⁶ · 2·10⁻³) / (0,1·10⁶ · 60·10⁻⁶) = 300 / 6 = 50 marta.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "25 marta",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "50 marta",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "75 marta",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "100 marta",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bosimi p = 0,2 MPa va harorati t = 7 °C bo'lgan gazning zichligi ρ = 2,41 kg/m³ ga teng. 1 kmol bunday gazning massasi qanchaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "T = 280 K. M = ρ·R·T / p = 2,41 · 8,31 · 280 / (0,2·10⁶) ≈ 0,028 kg/mol. Demak, 1 kmol gaz massasi 28 kg (azot).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "28 kg",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "32 kg",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "44 kg",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "16 kg",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "8 g kislorod (M₁ = 32 g/mol) va 22 g karbonat angidrid (M₂ = 44 g/mol) aralashmasining 1 moli massasi (molyar massasi) qanchaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "ν₁ = 8/32 = 0,25 mol, ν₂ = 22/44 = 0,5 mol. Jami ν = 0,75 mol, massa m = 30 g. M_ar = 30 / 0,75 = 40 g/mol.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "36 g/mol",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "38 g/mol",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "40 g/mol",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "42 g/mol",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ideal gazning o'rtacha kvadratik tezligi v_kv formulasi qaysi javobda to'g'ri berilgan?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Ideal gaz molekulalarining o'rtacha kvadratik tezligi v_kv = √(3RT/M) = √(3kT/m₀). Eng ehtimolli tezlik √(2RT/M), o'rtacha arifmetik esa √(8RT/(πM)).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "√(3RT / M)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "√(8RT / (πM))",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "√(2RT / M)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "√(RT / M)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir atomli ideal gazning o'zgarmas hajmdagi molyar issiqlik sig'imi C_v nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "C_v = (i/2)R. Bir atomli gaz uchun i = 3 bo'lgani uchun C_v = (3/2)R (va C_p = 5R/2).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "R / 2",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "3R / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "5R / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "7R / 2",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ikki atomli ideal gazning adiabata ko'rsatkichi γ = C_p / C_v nechaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "γ = (i + 2) / i. Ikki atomli gaz uchun i = 5 bo'lgani uchun γ = (5 + 2) / 5 = 7/5 = 1,40.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "1,67",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "1,40",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "1,33",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,20",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Adiabatik kengayishda (Q = 0) ideal gaz tashqi kuchlarga qarshi ish bajarsa, uning ichki energiyasi va harorati qanday o'zgaradi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Q = ΔU + A = 0 => ΔU = -A. Gaz musbat ish (A > 0) bajarganda ichki energiyasi ΔU < 0 kamayadi va gaz soviydi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Kamayadi",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Ortadi",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "O'zgarmaydi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Avval ortib, keyin kamayadi",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Izobarik jarayonda bir atomli ideal gazga berilgan issiqlikning qancha qismi gazning kengayish ishiga sarflanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "Bir atomli gazda ΔU = (3/2)νRΔT, A = νRΔT, Q = (5/2)νRΔT. Demak, A / Q = 1 / 2,5 = 0,4 = 40%.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "25%",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "40%",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "50%",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "60%",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Normal sharoitda (T = 273 K, p = 101,3 kPa) istalgan ideal gazning 1 moli egallaydigan molyar hajmi nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Avogadro qonuniga ko'ra normal sharoitda 1 mol istalgan ideal gaz V_m = 22,4 l = 22,4·10⁻³ m³ hajmni egallaydi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2,24 l",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "22,4 l",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "224 l",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "11,2 l",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gazning ichki ishqalanish (dinamik qovushqoqlik) koeffitsiyenti η va diffuziya koeffitsiyenti D orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "D = (1/3)<v><λ> va η = (1/3)ρ<v><λ> bo'lgani uchun η = ρ · D munosabat o'rinlidir.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "η = ρ · D",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "η = D / ρ",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "η = 3 · ρ · D",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "D = ρ · η",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gaz molekulasining o'rtacha erkin yugurish yo'li <λ> = 0,5 mm va o'rtacha tezligi 500 m/s bo'lsa, molekulaning 1 s dagi o'rtacha to'qnashuvlar soni z ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "1 s dagi to'qnashuvlar soni z = <v> / <λ> = 500 / (0,5·10⁻³) = 10⁶ s⁻¹.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10⁵ s⁻¹",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "10⁶ s⁻¹",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2,5·10⁵ s⁻¹",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "10⁷ s⁻¹",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Issiqlik o'tkazuvchanlik hodisasini tavsiflovchi Furye qonuni formulasida issiqlik oqimi zichligi nimaga proporsional?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Furye qonuniga ko'ra q = -κ·(dT/dx), ya'ni issiqlik oqimi zichligi harorat gradiyentiga proporsional (diffuziyada zichlik, ichki ishqalanishda tezlik gradiyentiga).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Harorat gradiyentiga (dT/dx)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Zichlik gradiyentiga (dρ/dx)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Tezlik gradiyentiga (dv/dx)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Bosim kvadratiga (p²)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Termodinamikaning ikkinchi qonuniga ko'ra yopiq (izolyatsiyalangan) tizimda sodir bo'ladigan qaytar va qaytmas jarayonlarda entropiya qanday o'zgaradi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Entropiyaning o'sish qonuniga ko'ra izolyatsiyalangan tizimda qaytar jarayonda ΔS = 0, qaytmas jarayonda esa ΔS > 0 bo'ladi (ΔS >= 0).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ΔS <= 0",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "ΔS >= 0",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Doimo ΔS = 0",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Doimo ΔS < 0",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Gaz molekulalarining tezliklar bo'yicha taqsimotini qaysi qonun tavsiflaydi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Muvozanatdagi ideal gaz molekulalarining tezliklari bo'yicha taqsimoti Maksvell taqsimoti bilan, potensial maydondagi koordinata bo'yicha taqsimoti esa Bolsman taqsimoti bilan aniqlanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Bolsman taqsimoti",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Maksvell taqsimoti",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Puasson taqsimoti",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Kirxgof qonuni",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "t = 27 °C haroratda va p = 100 kPa bosimda V = 25 l hajmni egallab turgan oltingugurt gazi (SO₂, M = 0,064 kg/mol) ning massasini (grammda) toping. R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "64.2",
+          "unit": "g",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "T = 300 K, V = 0,025 m³. m = pVM / (RT) = (100000 · 0,025 · 0,064) / (8,31 · 300) ≈ 0,0642 kg = 64,2 g.",
+          "choices": []
+        },
+        {
+          "text": "V = 10 m³ hajmli ballonda p = 25 kPa bosimda va t = 17 °C haroratda joylashgan gazning modda miqdori ν ni (molda) aniqlang. R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "103.7",
+          "unit": "mol",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "T = 17 + 273 = 290 K. ν = pV / (RT) = (25000 · 10) / (8,31 · 290) ≈ 103,7 mol.",
+          "choices": []
+        },
+        {
+          "text": "Massasi m = 10 g kislorod (M = 0,032 kg/mol) p = 100 kPa bosimda va t = 20 °C haroratda qanday hajmni (litrda) egallaydi? R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "7.61",
+          "unit": "l",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "T = 293 K. V = mRT / (Mp) = (0,01 · 8,31 · 293) / (0,032 · 100000) ≈ 0,00761 m³ = 7,61 l.",
+          "choices": []
+        },
+        {
+          "text": "Ideal issiqlik mashinasi isitkichining harorati T₁ = 400 K, sovutkichining harorati esa T₂ = 300 K. Mashinaning foydali ish koeffitsientini (foizda) hisoblang.",
+          "answer_type": "numeric",
+          "correct_answer": "25",
+          "unit": "%",
+          "numeric_tolerance": 0.01,
+          "difficulty": 1,
+          "solution": "Karno sikli FIK: η = (1 - T₂/T₁) · 100% = (1 - 300/400) · 100% = 25%.",
+          "choices": []
+        },
+        {
+          "text": "Ideal gaz p = 0,5 MPa o'zgarmas bosimda kengayib, hajmini ΔV = 0,2 m³ ga oshirdi. Gaz bajargan ishni (kJ da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "100",
+          "unit": "kJ",
+          "numeric_tolerance": 0.01,
+          "difficulty": 1,
+          "solution": "Izobarik jarayonda A = p·ΔV = 0,5·10⁶ Pa · 0,2 m³ = 10⁵ J = 100 kJ.",
+          "choices": []
+        },
+        {
+          "text": "p = 0,2 MPa bosimda V = 320 cm³ hajm egallab turgan 2 g azotning (M = 0,028 kg/mol) absolyut haroratini (Kelvinda) toping. R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "107.8",
+          "unit": "K",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "T = pVM / (mR) = (2·10⁵ · 320·10⁻⁶ · 0,028) / (0,002 · 8,31) = 1,792 / 0,01662 ≈ 107,8 K.",
+          "choices": []
+        },
+        {
+          "text": "Hajmi V = 12 l ballon p = 8,1 MPa bosim va t = 17 °C haroratda azot (M = 0,028 kg/mol) bilan to'ldirilgan. Ballondagi azot massasini (kg da) toping. R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "1.13",
+          "unit": "kg",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "T = 290 K, V = 0,012 m³. m = pVM / (RT) = (8,1·10⁶ · 0,012 · 0,028) / (8,31 · 290) ≈ 1,13 kg.",
+          "choices": []
+        },
+        {
+          "text": "Hajmi V₁ = 15 dm³ ballonda p₁ = 0,2 MPa bosimli gaz, ikkinchi ballonda esa p₂ = 1 MPa bosimli xuddi shu gaz (haroratlar bir xil) bor. Kran ochilganda umumiy bosim p = 0,4 MPa bo'lsa, ikkinchi ballon hajmini (litrda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "5",
+          "unit": "l",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "p₁V₁ + p₂V₂ = p(V₁ + V₂) => 0,2·15 + 1·V₂ = 0,4·(15 + V₂) => 3 + V₂ = 6 + 0,4V₂ => 0,6V₂ = 3 => V₂ = 5 dm³ = 5 l.",
+          "choices": []
+        },
+        {
+          "text": "Balandligi h = 5 m va pol yuzasi S = 200 m² bo'lgan auditoriyadagi havo massasini (kg da) toping. p = 100 kPa, t = 17 °C, M = 0,029 kg/mol, R = 8,31 J/(mol·K).",
+          "answer_type": "numeric",
+          "correct_answer": "1203",
+          "unit": "kg",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "V = S·h = 1000 m³, T = 290 K. m = pVM / (RT) = (10⁵ · 1000 · 0,029) / (8,31 · 290) ≈ 1203 kg.",
+          "choices": []
+        },
+        {
+          "text": "Kislorodning diffuziya koeffitsiyenti D = 1,22·10⁻⁵ m²/s va ichki ishqalanish koeffitsiyenti η = 1,95·10⁻⁵ Pa·s ga teng. Shu sharoitda gazning zichligini (kg/m³ da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "1.60",
+          "unit": "kg/m³",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "η = ρ · D bog'lanishdan ρ = η / D = 1,95·10⁻⁵ / (1,22·10⁻⁵) ≈ 1,60 kg/m³.",
+          "choices": []
+        },
+        {
+          "text": "Kislorodning diffuziya koeffitsiyenti D = 1,22·10⁻⁵ m²/s va erkin yugurish yo'li <λ> = 8,4·10⁻⁸ m bo'lsa, molekulalarning o'rtacha arifmetik tezligini (m/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "435.7",
+          "unit": "m/s",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "D = (1/3)<v><λ> formuladan <v> = 3D / <λ> = 3 · 1,22·10⁻⁵ / (8,4·10⁻⁸) ≈ 435,7 m/s.",
+          "choices": []
+        },
+        {
+          "text": "t = 7 °C haroratda berk shishadagi havoning bosimi p₁ = 100 kPa. Harorat t₂ = 27 °C gacha qizdirilganda (hajm o'zgarmas) bosim necha kPa bo'ladi?",
+          "answer_type": "numeric",
+          "correct_answer": "107.1",
+          "unit": "kPa",
+          "numeric_tolerance": 0.02,
+          "difficulty": 1,
+          "solution": "Izoxorik jarayonda p₂ = p₁ · (T₂ / T₁) = 100 · (300 / 280) ≈ 107,1 kPa.",
+          "choices": []
+        },
+        {
+          "text": "Gazning bosimi va hajmi o'zgarmas haroratda (T = const) o'zgaradigan termodinamik jarayon qanday jarayon deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Izotermik",
+          "difficulty": 1,
+          "solution": "Harorat doimiy qoladigan (T = const) termodinamik jarayon izotermik jarayon deyiladi va Boyl–Mariott qonuni (pV = const) bilan tavsiflanadi.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) modda miqdorining o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Mol",
+          "difficulty": 1,
+          "solution": "SI tizimida modda miqdori birligi Mol bo'lib, 1 mol moddada Avogadro doimiysiga teng (6,02·10²³) zarracha mavjud.",
+          "choices": []
+        },
+        {
+          "text": "Hajm o'zgarmas (V = const) bo'lganda kechadigan termodinamik jarayon nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Izoxorik",
+          "difficulty": 1,
+          "solution": "Doimiy hajmda (V = const) sodir bo'ladigan jarayon izoxorik jarayon deyiladi va Sharl qonuni (p/T = const) bilan tavsiflanadi.",
+          "choices": []
+        },
+        {
+          "text": "Bosim o'zgarmas (p = const) bo'lganda kechadigan termodinamik jarayon nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Izobarik",
+          "difficulty": 1,
+          "solution": "Doimiy bosimda (p = const) sodir bo'ladigan jarayon izobarik jarayon deyiladi va Gey-Lyussak qonuni (V/T = const) bilan tavsiflanadi.",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "Elektromagnetizm",
+      "slug": "elektromagnetizm",
+      "order": 3,
+      "problems": [
+        {
+          "text": "Zanjirning bir qismi uchun Om qonuni formulasi qaysi javobda to'g'ri ko'rsatilgan?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Zanjirning bir qismidagi tok kuchi (I) kuchlanishga (U) to'g'ri proporsional va qarshilikka (R) teskari proporsional: I = U / R.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "I = U / R",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "I = U * R",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "I = R / U",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "I = U + R",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Elektr tokining SI tizimidagi o'lchov birligi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 1,
+          "solution": "Elektr toki kuchining SI tizimidagi birligi Amper (A) bo'lib, fransuz fizigi Andre-Mari Amper sharafiga qo'yilgan.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Volt",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Om",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Amper",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "Vatt",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Vakuumdagi ikki nuqtaviy zaryadning o'zaro ta'sir kuchi Kulon qonuniga ko'ra qanday aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Kulon qonuniga ko'ra nuqtaviy zaryadlarning o'zaro ta'sir kuchi zaryadlar ko'paytmasiga to'g'ri, orasidagi masofaning kvadratiga teskari proporsional: F = k·|q₁q₂|/r².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "F = k·q₁·q₂ / r²",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "F = k·q₁·q₂ / r",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "F = k·(q₁ + q₂) / r²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "F = q₁·q₂·r² / k",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqtaviy q zaryaddan r masofadagi elektrostatik maydon kuchlanganligi E qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Nuqtaviy zaryadning elektr maydon kuchlanganligi E = F/q₀ = k·|q|/r² = |q|/(4πε₀r²).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "E = k·q / r",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "E = k·q / r²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "E = k·q² / r²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "E = q / (4πε₀)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Zaryadlardan biri 4 marta ortganda, nuqtaviy zaryadlarning o'zaro ta'sir kuchi o'zgarmas qolishi uchun ular orasidagi masofani necha marta oshirish kerak?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Kulon kuchida F ~ q₁q₂ / r². Zaryad 4 marta ortsa, maxrajdagi r² ham 4 marta ortishi kerak, ya'ni masofa r ni √4 = 2 marta oshirish lozim.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 marta",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "4 marta",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "8 marta",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "16 marta",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Metall sharga q = 3,2 nC musbat zaryad berildi. Buning uchun shardan nechta elektron olingan (e = 1,6·10⁻¹⁹ C)?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Elektronlar soni N = q / e = 3,2·10⁻⁹ / (1,6·10⁻¹⁹) = 2·10¹⁰ ta.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2·10⁹",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "2·10¹⁰",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "5·10⁹",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2·10¹¹",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ikkita zaryad havoda r₁ = 5 cm masofada F₁ = 120 µN kuch bilan ta'sirlashadi. Suyuqlik ichida r₂ = 10 cm masofada kuch F₂ = 15 µN bo'lsa, suyuqlikning dielektrik singdiruvchanligi ε ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 3,
+          "solution": "F₁ / F₂ = ε · (r₂ / r₁)² => 120 / 15 = ε · (10 / 5)² => 8 = 4ε => ε = 2.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ε = 2",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "ε = 4",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "ε = 6",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ε = 8",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Yopiq sirt orqali o'tuvchi elektr maydon kuchlanganligi oqimi Φ_E uchun Ostrogradskiy–Gauss teoremasi qanday yoziladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Ostrogradskiy–Gauss teoremasiga ko'ra vakuumda ixtiyoriy yopiq sirtdan o'tuvchi elektr maydon kuchlanganligi oqimi sirt ichidagi zaryadlar yig'indisini ε₀ ga bo'linganiga teng: Φ_E = Σq / ε₀.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Φ_E = Σq / ε₀",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Φ_E = ε₀ · Σq",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Φ_E = 0 doimo",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Φ_E = Σq · r²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Qoplamalari yuzasi S, orasidagi masofa d va dielektrik singdiruvchanligi ε bo'lgan yassi kondensatorning elektr sig'imi qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Yassi kondensator sig'imi C = ε₀εS / d formula bilan aniqlanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "C = ε₀εS / d",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "C = ε₀εd / S",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "C = ε₀S / (εd)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "C = ε₀εS · d",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Yassi kondensator qoplamalari orasiga shisha plastinka (ε = 7) kiritilib, U₁ = 100 V kuchlanishgacha zaryadlandi va manbadan uzildi. Shisha plastinka chiqarib olinsa, kuchlanish necha volt bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Manbadan uzilganda zaryad q = const. Shisha chiqarilganda sig'im ε = 7 marta kamayadi (C₂ = C₁/7), shuning uchun kuchlanish U₂ = q/C₂ = 7·U₁ = 700 V bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "14,3 V",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "100 V",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "700 V",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "350 V",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Sig'imi C va kuchlanishi U bo'lgan zaryadlangan kondensatorning elektr maydon energiyasi qaysi formula bilan ifodalanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Kondensatorning energiyasi W = qU/2 = CU²/2 = q²/(2C) ko'rinishida aniqlanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "W = C·U",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "W = C·U² / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "W = C²·U / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "W = U² / (2C)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Berk zanjirda tok manbaining EYuK ε, tashqi qarshilik R va ichki qarshilik r bo'lsa, tok kuchi I qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "To'liq (berk) zanjir uchun Om qonuniga ko'ra I = ε / (R + r).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "I = ε / R",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "I = ε / (R + r)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "I = ε·(R + r)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "I = ε / (R - r)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Kirxgofning birinchi qoidasi (tugundagi toklarning algebraik yig'indisi ΣI_i = 0) qaysi fizik qonunning natijasidir?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Tugunda zaryad to'planib qolmasligi sababli kirayotgan toklar yig'indisi chiqayotgan toklar yig'indisiga teng; bu zaryadning saqlanish qonunidan kelib chiqadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Energiya saqlanish qonuni",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Elektr zaryadning saqlanish qonuni",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Impuls saqlanish qonuni",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Kulon qonuni",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "O'zgarmas R qarshilikli o'tkazgichdan t vaqt davomida I tok o'tganda ajralib chiqadigan issiqlik miqdori (Joul–Lens qonuni) qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Joul–Lens qonuniga ko'ra o'zgarmas tokda o'tkazgichdan ajraladigan issiqlik miqdori Q = I²·R·t = U·I·t.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Q = I·R·t",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Q = I²·R·t",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Q = U·I / t",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Q = I² / (R·t)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "O'tkazgichdan o'tayotgan tok kuchi t = 10 s davomida 0 dan 3 A gacha bir tekis oshdi. Shu vaqtda o'tkazgichdan qancha zaryad o'tgan?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Tok kuchi chiziqli oshgani uchun o'rtacha tok I_o'rt = (0 + 3)/2 = 1,5 A. O'tgan zaryad q = I_o'rt · t = 1,5 · 10 = 15 C.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "3 C",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "15 C",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "30 C",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "7,5 C",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Qarshiligi R_a = 0,16 Ω bo'lgan ampermetr R_sh = 0,04 Ω shunt bilan ulangan. Ampermetr I_a = 6 A ko'rsatayotgan bo'lsa, tarmoqdagi umumiy tok kuchini toping.",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Parallel ulanganida U = I_a·R_a = I_sh·R_sh. Bundan I_sh = 6·0,16 / 0,04 = 24 A. Umumiy tok I = I_a + I_sh = 6 + 24 = 30 A.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "18 A",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "24 A",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "30 A",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "36 A",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Vakuumda cheksiz uzun to'g'ri o'tkazgichdan I tok o'tmoqda. Undan r masofadagi magnit maydon induksiyasi B qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Bio–Savar–Laplas qonunidan cheksiz uzun to'g'ri tokli o'tkazgichning magnit induksiyasi B = μ₀·I / (2πr) formula bilan topiladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "B = μ₀·I / (2πr)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "B = μ₀·I / (2r)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "B = μ₀·I·r / (2π)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "B = μ₀·I / (4πr²)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Uzun, ingichka to'g'ri o'tkazgichdan I = 20 A tok o'tmoqda. Undan a = 4 cm masofada magnit maydon induksiyasi B nimaga teng (μ₀ = 4π·10⁻⁷ H/m)?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "B = μ₀·I / (2πa) = (4π·10⁻⁷ · 20) / (2π · 0,04) = 10⁻⁴ T = 100 µT.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10 µT",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "50 µT",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "100 µT",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "200 µT",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Magnit maydonda harakatlanayotgan q zaryadli zarrachaga ta'sir etuvchi Lorens kuchining moduli qaysi formula bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Lorens kuchi moduli F = |q|·v·B·sinα ga teng va tezlik vektorining magnit induksiyasiga perpendikulyar tashkil etuvchisiga bog'liq.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "F = q·v·B·sinα",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "F = I·B·l·sinα",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "F = q·E",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "F = q·v·B·cosα",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Induktivligi L bo'lgan g'altakdan I tok o'tganda hosil bo'ladigan magnit maydon energiyasi formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Tokli g'altakning magnit maydon energiyasi W = L·I² / 2 formula bilan hisoblanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "W = L·I / 2",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "W = L·I² / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "W = L²·I / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "W = Φ·I",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Vakuumda bir-biridan r = 6 cm masofada joylashgan ikkita bir xil nuqtaviy zaryad F = 0,1 N kuch bilan ta'sirlashadi. Zaryad miqdorini toping (k = 9·10⁹ N·m²/C²).",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "F = k·q²/r² => q = r·√(F/k) = 0,06·√(0,1 / 9·10⁹) = 0,06 · (10⁻⁵/3) = 2·10⁻⁷ C = 0,2 µC.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,1 µC",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,2 µC",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "0,4 µC",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2,0 µC",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Elektrostatik maydonning kuch chiziqlari ekvipotensial sirtlarga nisbatan qanday yo'nalgan bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Ekvipotensial sirt bo'ylab zaryadni ko'chirishda ish nol (A = qΔφ = 0) bo'lgani uchun kuch chiziqlari doimo ekvipotensial sirtlarga perpendikulyar bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Parallel",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Perpendikulyar (tik)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "45° burchak ostida",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Ixtiyoriy burchak ostida",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Sirti bo'ylab σ zichlik bilan tekis zaryadlangan cheksiz tekis plastinkaning elektr maydon kuchlanganligi E nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Ostrogradskiy–Gauss teoremasidan tekis zaryadlangan cheksiz tekislik hosil qilgan maydon kuchlanganligi E = σ / (2ε₀).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "E = σ / (2ε₀)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "E = σ / ε₀",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "E = σ / (4πε₀)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "E = 2σ / ε₀",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Havo to'ldirilgan kondensator U₁ = 600 V gacha zaryadlanib manbadan uzildi va xuddi shunday farforli zaryadsiz kondensatorga parallel ulandi. Kuchlanish U₂ = 100 V ga tushsa, farforning ε ini toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "Zaryad saqlanadi: C₁U₁ = (C₁ + εC₁)U₂ => 600 = (1 + ε)·100 => 1 + ε = 6 => ε = 5.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ε = 4",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "ε = 5",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "ε = 6",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ε = 7",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Sig'imlari C₁ va C₂ bo'lgan ikki kondensator ketma-ket ulanganda umumiy sig'im C qanday topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Kondensatorlar ketma-ket ulanganda 1/C = 1/C₁ + 1/C₂, ya'ni C = C₁·C₂ / (C₁ + C₂).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "C = C₁ + C₂",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "C = C₁·C₂ / (C₁ + C₂)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "C = (C₁ + C₂) / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "C = C₁ - C₂",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Radiusi R₁ = 3 cm va zaryadi q = 1 nC bo'lgan shar R₂ = 4 cm radiusli yerga ulangan konsentrik shar ichida joylashgan. Ichki sharning potensiali necha volt?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "φ₁ = k·q·(1/R₁ - 1/R₂) = 9·10⁹ · 10⁻⁹ · (1/0,03 - 1/0,04) = 9 · (100/3 - 25) = 9 · 25/3 = 75 V.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "50 V",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "75 V",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "100 V",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "300 V",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ikkita lampochka va qo'shimcha qarshilik R ketma-ket qilib U = 110 V tarmoqqa ulangan. Har bir lampochkada kuchlanish 40 V, tok kuchi I = 12 A bo'lsa, R qarshilikni toping.",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Qo'shimcha qarshilikdagi kuchlanish U_R = 110 - 2·40 = 30 V. Demak, R = U_R / I = 30 / 12 = 2,5 Ω.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2,5 Ω",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "3,3 Ω",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "5,0 Ω",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "6,7 Ω",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Uzunligi l, kesim yuzasi S va solishtirma qarshiligi ρ bo'lgan metall o'tkazgichning qarshiligi qaysi formula bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "O'tkazgich qarshiligi uning uzunligiga to'g'ri, ko'ndalang kesim yuzasiga teskari proporsional: R = ρ·l / S.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "R = ρ·S / l",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "R = ρ·l / S",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "R = l / (ρ·S)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "R = ρ·l·S",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Om qonunining differensial ko'rinishi (tok zichligi j, solishtirma o'tkazuvchanlik γ va maydon kuchlanganligi E orasidagi bog'lanish) qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Om qonunining differensial ko'rinishiga ko'ra o'tkazgich ichidagi tok zichligi j = γ·E = E/ρ.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "j = γ · E",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "j = E / γ",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "j = γ / E",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "j = γ · E²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "E.Yu.K. ε = 1,5 V va ichki qarshiligi r bo'lgan tok manbai R tashqi qarshilikka ulanganda tok manbaining foydali ish koeffitsienti (FIK) formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Manba FIKi foydali quvvatning to'liq quvvatga nisbatiga teng: η = U / ε = I·R / (I·(R + r)) = R / (R + r).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "η = R / (R + r)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "η = r / (R + r)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "η = (R + r) / R",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "η = R / r",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tok o'tayotgan to'g'ri o'tkazgichga magnit maydoni tomonidan ta'sir etuvchi Amper kuchi formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Amper qonuniga ko'ra bir jinsli magnit maydonda tokli o'tkazgichga ta'sir etuvchi kuch F = I·B·l·sinα.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "F = I·B·l·sinα",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "F = I·B·l·cosα",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "F = q·v·B·sinα",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "F = B·S·cosα",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Magnit maydoniga perpendikulyar uchib kirgan zaryadli zarracha qanday trayektoriya bo'ylab harakatlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Lorens kuchi tezlikka doimo perpendikulyar bo'lib markazga intilma kuch vazifasini bajaradi, shu bois zarracha aylana bo'ylab tekis aylanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "To'g'ri chiziq",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Aylana",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Parabola",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Giperbola",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Magnit oqimi Φ ning Xalqaro birliklar tizimidagi (SI) o'lchov birligi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Magnit oqimining (Φ = B·S·cosα) SI birligi Veber (Wb) dir. 1 Wb = 1 T·m².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Tesla",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Veber",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Genri",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Farad",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "O'zinduksiya EYuK formulasi qaysi javobda to'g'ri ko'rsatilgan?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Konturdagi tok kuchi o'zgarganda o'zinduksiya EYuK ε_i = -L·(dI/dt) hosil bo'ladi; L — kontur induktivligi (birligi Genri).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ε_i = -L·(dI/dt)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "ε_i = -C·(dU/dt)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "ε_i = L·I²/2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ε_i = -Φ·dt",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ballastik galvanometrga ulangan halqaga magnit kiritilganda zanjirdan q = 50 µC zaryad oqib o'tdi. Galvanometr qarshiligi R = 10 Ω bo'lsa, magnit oqimi o'zgarishi ΔΦ ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Induksiyalangan zaryad q = ΔΦ / R => ΔΦ = q · R = 50·10⁻⁶ · 10 = 5·10⁻⁴ Wb = 0,5 mWb.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,5 mWb",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "5,0 mWb",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "0,05 mWb",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "50 mWb",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Induksiyasi B = 0 dan B = 1 T gacha Δt = 0,005 s da tekis o'zgarganda kesim yuzasi S = 25 cm² o'zakda ε_i = 50 V EYuK hosil bo'lishi uchun o'ramlar soni N nechta bo'lishi kerak?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 3,
+          "solution": "ε_i = N·ΔB·S / Δt => N = ε_i·Δt / (ΔB·S) = 50·0,005 / (1 · 25·10⁻⁴) = 0,25 / 0,0025 = 100 ta.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "25 ta",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "50 ta",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "100 ta",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "200 ta",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Umumiy uzunligi l = 200 m va ko'ndalang kesim yuzasi S = 5 mm² bo'lgan mis simdan (ρ = 1,7·10⁻⁸ Ω·m) I = 10 A tok o'tmoqda. Simdagi kuchlanish pasayishini (voltlarda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "6.8",
+          "unit": "V",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "Sim qarshiligi R = ρ·l/S = 1,7·10⁻⁸ · 200 / (5·10⁻⁶) = 0,68 Ω. Kuchlanish tushuvi ΔU = I·R = 10 · 0,68 = 6,8 V.",
+          "choices": []
+        },
+        {
+          "text": "Qarshiligi R_a = 0,16 Ω bo'lgan ampermetr R_sh = 0,04 Ω qarshilik bilan shuntlangan. Ampermetr I_a = 6 A tokni ko'rsatmoqda. Tarmoqdagi to'liq tok kuchini (Amperda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "30",
+          "unit": "A",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Ampermetr va shuntdagi kuchlanish teng: U = 6 · 0,16 = 0,96 V. Shunt toki I_sh = 0,96 / 0,04 = 24 A. Umumiy tok I = 6 + 24 = 30 A.",
+          "choices": []
+        },
+        {
+          "text": "Sig'imlari C₁ = 1 µF va C₂ = 2 µF bo'lgan kondensatorlar mos ravishda U₁ = 20 V va U₂ = 50 V kuchlanishgacha zaryadlanib, bir xil ishorali qutblari bilan parallel ulandi. Umumiy kuchlanishni (V da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "40",
+          "unit": "V",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Umumiy zaryad q = C₁U₁ + C₂U₂ = 1·20 + 2·50 = 120 µC, umumiy sig'im C = 1 + 2 = 3 µF. Demak, U = q / C = 120 / 3 = 40 V.",
+          "choices": []
+        },
+        {
+          "text": "Induksiyasi B = 1 T bo'lgan bir jinsli magnit maydoniga tekisligi kuch chiziqlariga perpendikulyar qilib yuzasi S = 100 cm² sim o'ram joylashtirilgan. Maydon Δt = 0,001 s da tekis o'chirilsa, hosil bo'lgan induksiya EYuK ni (V da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "10",
+          "unit": "V",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Faradey qonuniga ko'ra |ε_i| = ΔΦ / Δt = B·S / Δt = (1 · 100·10⁻⁴) / 0,001 = 10 V.",
+          "choices": []
+        },
+        {
+          "text": "Vakuumda bir-biridan r = 0,3 m masofada joylashgan q₁ = 2 µC va q₂ = 3 µC nuqtaviy zaryadlarning o'zaro ta'sir kuchini (N da) hisoblang (k = 9·10⁹ N·m²/C²).",
+          "answer_type": "numeric",
+          "correct_answer": "0.6",
+          "unit": "N",
+          "numeric_tolerance": 0.02,
+          "difficulty": 1,
+          "solution": "Kulon qonuniga ko'ra F = k·q₁·q₂ / r² = 9·10⁹ · 2·10⁻⁶ · 3·10⁻⁶ / 0,3² = 0,6 N.",
+          "choices": []
+        },
+        {
+          "text": "O'tkazgichdan o'tayotgan tok kuchi I = 4 + 2t (A) qonun bo'yicha o'zgaradi. t₁ = 2 s dan t₂ = 6 s gacha o'tkazgich kesimidan o'tgan zaryadni (Kulonda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "48",
+          "unit": "C",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "q = ∫₂⁶ (4 + 2t)dt = (4t + t²)|₂⁶ = (24 + 36) - (8 + 4) = 60 - 12 = 48 C.",
+          "choices": []
+        },
+        {
+          "text": "Mis simdan o'tayotgan tok zichligi j = 3 A/mm² ga teng. Simning solishtirma qarshiligi ρ = 1,7·10⁻⁸ Ω·m bo'lsa, o'tkazgichdagi elektr maydon kuchlanganligini (mV/m da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "51",
+          "unit": "mV/m",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "j = 3·10⁶ A/m². Differensial Om qonunidan E = ρ·j = 1,7·10⁻⁸ · 3·10⁶ = 0,051 V/m = 51 mV/m.",
+          "choices": []
+        },
+        {
+          "text": "Sig'imi C₁ = 0,2 µF kondensator U₁ = 320 V gacha zaryadlanib, U₂ = 450 V gacha zaryadlangan ikkinchi kondensatorga parallel ulandi. Umumiy kuchlanish 400 V bo'lsa, ikkinchi kondensator sig'imini (µF da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "0.32",
+          "unit": "µF",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "Zaryad saqlanishidan C₁U₁ + C₂U₂ = (C₁ + C₂)U => 0,2·(400 - 320) = C₂·(450 - 400) => C₂ = 16 / 50 = 0,32 µF.",
+          "choices": []
+        },
+        {
+          "text": "Bir-biridan r = 0,1 m masofada joylashgan ikkita cheksiz uzun parallel o'tkazgichdan qarama-qarshi yo'nalishda I = 30 A tok o'tmoqda. O'tkazgichlar orasining o'rtasidagi magnit maydon kuchlanganligini (A/m da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "191",
+          "unit": "A/m",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "Qarama-qarshi toklar orasidagi maydonlar qo'shiladi: H = 2 · I / (2π · (r/2)) = 2·30 / (2π·0,05) ≈ 191 A/m.",
+          "choices": []
+        },
+        {
+          "text": "Radiusi R = 15 cm bo'lgan metall disk induksiyasi B = 3 T bir jinsli magnit maydonida (maydonga perpendikulyar tekislikda) ν = 10 ayl/s chastota bilan aylanmoqda. Disk markazi va qirrasi orasidagi potensiallar ayirmasini (V da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "2.12",
+          "unit": "V",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "ε_i = B·ω·R² / 2 = B·π·ν·R² = 3 · 3,1416 · 10 · 0,15² ≈ 2,12 V.",
+          "choices": []
+        },
+        {
+          "text": "Yassi kondensator qoplamalaridagi zaryad sirt zichligi σ = 0,2 µC/m². Qoplamalar oralig'i d₁ = 1 mm dan d₂ = 3 mm gacha kengaytirilsa (ε = 1), potensiallar ayirmasi qanchaga (V da) ortadi (ε₀ = 8,85·10⁻¹² F/m)?",
+          "answer_type": "numeric",
+          "correct_answer": "45.2",
+          "unit": "V",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "E = σ / ε₀ = 0,2·10⁻⁶ / 8,85·10⁻¹² ≈ 22599 V/m. ΔU = E·(d₂ - d₁) = 22599 · 0,002 ≈ 45,2 V.",
+          "choices": []
+        },
+        {
+          "text": "Doiraviy kontur o'qida kontur tekisligidan x = 3 cm masofada joylashgan nuqtadagi magnit maydon kuchlanganligini (A/m da) toping. Kontur radiusi R = 4 cm, tok kuchi I = 2 A.",
+          "answer_type": "numeric",
+          "correct_answer": "12.8",
+          "unit": "A/m",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "H = I·R² / (2·(R² + x²)^(3/2)) = 2·0,0016 / (2·0,05³) = 0,0016 / 0,000125 = 12,8 A/m.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) magnit maydon induksiyasining o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Tesla",
+          "difficulty": 1,
+          "solution": "SI tizimida magnit maydon induksiyasi birligi Nikola Tesla sharafiga Tesla (T) deb ataladi. 1 T = 1 Wb/m².",
+          "choices": []
+        },
+        {
+          "text": "Induksiya tokining yo'nalishi doimo uni yuzaga keltirayotgan magnit oqimi o'zgarishiga qarshilik ko'rsatishini ifodalovchi qoida qaysi olim nomi bilan ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Lents",
+          "difficulty": 1,
+          "solution": "Emiliy Lents qoidasiga ko'ra yopiq konturdagi induksiya toki o'zining magnit maydoni bilan uni vujudga keltirayotgan tashqi magnit oqimi o'zgarishiga qarshilik ko'rsatadi.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) elektr sig'imining o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Farad",
+          "difficulty": 1,
+          "solution": "SI tizimida elektr sig'imi birligi Maykl Faradey sharafiga Farad (F) deb nomlangan. 1 F = 1 C/V.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) g'altak induktivligining o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Genri",
+          "difficulty": 1,
+          "solution": "SI tizimida induktivlik birligi Jozef Genri sharafiga Genri (H) deb nomlangan. 1 H = 1 Wb/A.",
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "Tebranishlar va to'lqinlar",
+      "slug": "tebranishlar-va-tolqinlar",
+      "order": 4,
+      "problems": [
+        {
+          "text": "Garmonik tebranishlarning kinematik tenglamasi qaysi ko'rinishda yoziladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Garmonik tebranishlarda siljish vaqt bo'yicha sinus yoki kosinus qonuniga bo'ysunadi: x = A·cos(ωt + φ₀), bu yerda A — amplituda, ω — siklik chastota, φ₀ — boshlang'ich faza.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "x = A·cos(ωt + φ₀)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "x = A·e^(-δt)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "x = v₀t + at²/2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "x = A·ω²·t",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranishlarning siklik (doiraviy) chastotasi ω va tebranish davri T orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Siklik chastota ω = 2πν = 2π / T bo'lib, birlik vaqt (1 s) ichidagi faza o'zgarishini (rad/s) bildiradi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ω = 2π·T",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "ω = 2π / T",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "ω = T / (2π)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ω = 1 / T",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Uzunligi l bo'lgan matematik mayatnikning kichik tebranishlari davri T qaysi formula bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Matematik mayatnikning xususiy tebranishlar davri T = 2π·√(l / g) bo'lib, yuk massasiga bog'liq emas.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "T = 2π·√(l / g)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "T = 2π·√(g / l)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "T = 2π·√(m / k)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "T = (1 / 2π)·√(l / g)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bikrligi k bo'lgan prujinaga osilgan m massali jismning (prujinali mayatnik) tebranish davri T qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Prujinali mayatnikning xususiy tebranish davri T = 2π·√(m / k) formula bilan hisoblanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "T = 2π·√(k / m)",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "T = 2π·√(m / k)",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "T = √(m / k)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "T = 2π·√(l / g)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranishda maksimal siljish A = 10 cm, maksimal tezlik v_m = 20 cm/s ga teng. Siklik chastota ω ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Maksimal tezlik v_m = ω·A bo'lgani uchun ω = v_m / A = 20 / 10 = 2 rad/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,5 rad/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "2 rad/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "200 rad/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "10 rad/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqtaning garmonik tebranish tezligi v = 6·10⁻²·sin(100t) m/s qonuniga bo'ysunadi. Tezlanishning maksimal qiymati a_max nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "v_max = 0,06 m/s va ω = 100 rad/s. Maksimal tezlanish a_max = ω·v_max = 100 · 0,06 = 6 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,06 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,6 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "6 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "60 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqta garmonik tebranma harakat qilmoqda: A = 0,05 m, v_max = 0,12 m/s. Maksimal tezlanish a_max ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "ω = v_max / A = 0,12 / 0,05 = 2,4 rad/s. Maksimal tezlanish a_max = ω²·A = v_max² / A = 0,12² / 0,05 = 0,288 m/s².",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,144 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,288 m/s²",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2,4 m/s²",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "0,60 m/s²",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranayotgan prujinali mayatnikning (bikrligi k, amplitudasi A) to'liq mexanik energiyasi qaysi formula bilan topiladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Garmonik tebranayotgan tizimning to'liq energiyasi maksimal potensial (yoki maksimal kinetik) energiyaga teng: E = k·A² / 2 = m·ω²·A² / 2.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "E = k·A",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "E = k·A² / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "E = k²·A / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "E = m·A² / 2",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Massasi m = 0,01 kg zarracha T = 2 s davr bilan garmonik tebranmoqda. To'liq energiya E = 0,1 mJ bo'lsa, amplituda A ni (sm da) toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 3,
+          "solution": "ω = 2π/T = π rad/s. E = mω²A²/2 formuladan A = √(2E / (mω²)) = √(2·10⁻⁴ / (0,01·π²)) ≈ 0,045 m = 4,5 cm.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2,25 cm",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "4,5 cm",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "9,0 cm",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,5 cm",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir to'g'ri chiziq bo'ylab bir xil chastotali, amplitudalari A₁ va A₂, fazalar farqi Δφ = π bo'lgan ikki garmonik tebranish qo'shilsa, natijaviy amplituda nimaga teng bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Natijaviy amplituda A² = A₁² + A₂² + 2A₁A₂cos(Δφ). Δφ = π da cos(π) = -1 bo'lgani uchun A = |A₁ - A₂|.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "A₁ + A₂",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "|A₁ - A₂|",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "√(A₁² + A₂²)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "(A₁ + A₂) / 2",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Amplitudalari teng (A₁ = A₂), chastotalari bir xil, fazalar farqi Δφ = π/2 bo'lgan ikkita o'zaro perpendikulyar tebranish qo'shilganda nuqtaning trayektoriyasi qanday shaklda bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "(x/A)² + (y/A)² = 1 tenglama hosil bo'ladi, ya'ni amplitudalar teng va Δφ = π/2 bo'lganda trayektoriya aylana bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "To'g'ri chiziq kesmasi",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Aylana",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Parabola",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Giperbola",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Induktivligi L va elektr sig'imi C bo'lgan ideal tebranish konturidagi erkin elektromagnit tebranishlar davrini aniqlovchi Tomson formulasi qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Ideal LC konturdagi erkin elektromagnit tebranishlar davri Tomson formulasi bilan topiladi: T = 2π·√(L·C).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "T = 2π·√(L·C)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "T = 2π·√(L / C)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "T = 1 / (2π·√(L·C))",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "T = √(L·C)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tebranish konturi C = 5 µF kondensator va L = 0,2 H g'altakdan iborat. Kondensatordagi maksimal kuchlanish U₀ = 90 V bo'lsa, konturdagi maksimal tok kuchi I₀ ni toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Energiya saqlanish qonuniga ko'ra C·U₀²/2 = L·I₀²/2, bundan I₀ = U₀·√(C/L) = 90·√(5·10⁻⁶ / 0,2) = 0,45 A.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,25 A",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "0,45 A",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "0,90 A",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1,80 A",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "So'nuvchi tebranishlarning logarifmik dekrementi θ (yoki δ) qaysi ifoda bilan aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Logarifmik dekrement bir davr oralig'idagi ikki ketma-ket amplituda nisbatining natural logarifmiga teng: θ = ln(A(t)/A(t+T)) = δ·T.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "θ = ln(A(t) / A(t + T))",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "θ = A(t) / A(t + T)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "θ = β / T",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "θ = ω₀ · T",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Mayatnikning so'nuvchi tebranishlar amplitudasi t₁ = 5 min davomida 2 marta kamaydi. Boshlang'ich holatdan qancha vaqt o'tgach amplituda 8 marta kamayadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Amplituda eksponensial kamayadi: A(t) = A₀·e^(-δt). 8 = 2³ bo'lgani uchun vaqt ham 3 baravar ko'p, ya'ni t₂ = 3 · 5 = 15 min bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "10 min",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "15 min",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "20 min",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "40 min",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "To'lqin uzunligi λ, to'lqinning tarqalish tezligi v va tebranish davri T orasidagi asosiy bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "To'lqin bir davr T ichida bosib o'tadigan masofa to'lqin uzunligi deyiladi: λ = v·T = v/ν.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "λ = v / T",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "λ = v · T",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "λ = T / v",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "λ = 2πvT",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Elastik ko'ndalang to'lqinlar qanday muhitlarda tarqala oladi?",
+          "answer_type": "choice",
+          "correct_answer": "C",
+          "difficulty": 2,
+          "solution": "Ko'ndalang mexanik to'lqinlar siljish deformatsiyasiga qarshilik ko'rsatuvchi qattiq jismlarda (shuningdek suyuqlik sirtida) tarqaladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Faqat gazlarda",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Gaz, suyuqlik va qattiq jismlar hajmida",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Qattiq jismlar va suyuqlik sirtida",
+              "is_correct": true
+            },
+            {
+              "label": "D",
+              "text": "Faqat vakuumda",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "To'g'ri chiziq bo'ylab v = 100 m/s tezlik va T = 0,01 s davr bilan tarqalayotgan to'lqinda bir-biridan Δx = 0,25 m masofadagi ikki nuqtaning fazalar farqini toping.",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "To'lqin uzunligi λ = v·T = 100 · 0,01 = 1 m. Fazalar farqi Δφ = 2π·Δx / λ = 2π · 0,25 / 1 = π/2 rad.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "π / 4 rad",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "π / 2 rad",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "π rad",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2π rad",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir-biridan Δx = 10 cm masofada joylashgan nuqtalarning fazalar farqi Δφ = π/4, chastota esa ν = 6000 Hz bo'lsa, to'lqin qanday tezlik bilan tarqaladi?",
+          "answer_type": "choice",
+          "correct_answer": "D",
+          "difficulty": 3,
+          "solution": "Δφ = 2π·Δx / λ => λ = 2π·0,1 / (π/4) = 0,8 m. Tezlik v = λ·ν = 0,8 · 6000 = 4800 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "600 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "1200 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "2400 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "4800 m/s",
+              "is_correct": true
+            }
+          ]
+        },
+        {
+          "text": "Elektromagnit to'lqinlarning vakuumdagi tarqalish tezligi c qanday kattaliklar orqali aniqlanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Maksvell nazariyasiga ko'ra elektromagnit to'lqinning vakuumdagi tezligi c = 1 / √(ε₀·μ₀) ≈ 3·10⁸ m/s ga teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "c = 1 / √(ε₀·μ₀)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "c = √(ε₀·μ₀)",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "c = √(μ₀ / ε₀)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "c = ε₀ / μ₀",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranishlarning tenglamasi y = 2·sin(πt/2 + π/4) ko'rinishga ega. Tebranishlar davri T nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Siklik chastota ω = π/2 rad/s. Davr T = 2π / ω = 2π / (π/2) = 4 s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "4 s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "0,5 s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "8 s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Moddiy nuqtaning tebranishi x = 0,05·cos(t) (SI) tenglama bilan berilgan. t = 0 boshlang'ich momentda nuqtaning tezligi v(0) nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "v(t) = dx/dt = -0,05·sin(t). t = 0 da sin(0) = 0 bo'lgani uchun v(0) = 0.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "0,05 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "-0,05 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "0,1 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Nuqta y = A·sin(ωt + φ) tenglama bilan tebranmoqda. A = 4 cm, y(0) = 2 cm va y'(0) > 0 bo'lsa, boshlang'ich faza φ nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "y(0) = 4·sinφ = 2 => sinφ = 1/2. Shuningdek y'(0) = 4ω·cosφ > 0 => cosφ > 0. Demak, φ = π/6.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "π / 6",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "π / 3",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "π / 2",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "5π / 6",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Matematik mayatnikning uzunligi 4 marta oshirilsa, uning tebranish davri qanday o'zgaradi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "T = 2π·√(l/g) bo'lgani uchun uzunlik 4 marta oshganda davr √4 = 2 marta ortadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 marta ortadi",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "4 marta ortadi",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "2 marta kamayadi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "O'zgarmaydi",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tebranish tenglamasi y = A·sin(ω(t + τ)) bo'lib, ω = 2,5 rad/s va τ = 0,4 s. Boshlang'ich faza φ₀ nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "y = A·sin(ωt + ωτ), shuning uchun boshlang'ich faza φ₀ = ω·τ = 2,5 · 0,4 = 1,0 rad.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "0,4 rad",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "1,0 rad",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "2,5 rad",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "6,25 rad",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranayotgan jismda kinetik energiya qachon maksimal qiymatga erishadi?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 1,
+          "solution": "Muvozanat holatidan (x = 0) o'tayotganda tezlik eng katta bo'ladi, shuning uchun kinetik energiya maksimal, potensial energiya esa nol bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Eng chekka (maksimal siljish) nuqtada",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "Muvozanat holatidan o'tayotganda",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "Tezlanish maksimal bo'lganda",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Siljish A/2 ga teng bo'lganda",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Bir-biriga yaqin chastotali (ω₁ ≈ ω₂) ikkita bir yo'nalishli tebranish qo'shilganda qanday tebranish hosil bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Chastotalari bir-biriga yaqin ikki tebranish qo'shilganda amplitudasi davriy o'zgarib turuvchi tepkili tebranish (biyeniye) hosil bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Tepkili (biyeniye) tebranish",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "So'nuvchi tebranish",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Turg'un to'lqin",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Aperiodik jarayon",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "So'nuvchi tebranishlarda so'nish koeffitsiyenti δ, tizim massasi m va muhit qarshilik koeffitsiyenti r orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "So'nuvchi tebranish tenglamasi x'' + 2δx' + ω₀²x = 0 dan so'nish koeffitsiyenti δ = r / (2m) ekanligi kelib chiqadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "δ = r / (2m)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "δ = r / m",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "δ = 2r / m",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "δ = √(r / m)",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Kichik so'nishda (θ << 1) tebranma tizimning asilligi Q va logarifmik dekrement θ orasidagi bog'lanish qaysi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Asillik Q = 2π·E / |ΔE|. Kichik so'nishda Q ≈ π / θ = π·N (N — amplituda e marta kamayguncha bo'lgan tebranishlar soni).",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Q = π / θ",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Q = θ / π",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Q = 2π·θ",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Q = 1 / θ",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Tebranish konturi kondensatorining sig'imi 4 marta oshirilsa, erkin elektromagnit tebranishlar davri qanday o'zgaradi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Tomson formulasiga ko'ra T = 2π√(LC). C sig'im 4 marta ortsa, davr √4 = 2 marta ortadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "2 marta ortadi",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "4 marta ortadi",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "2 marta kamayadi",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "O'zgarmaydi",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Ketma-ket ulangan R, L, C o'zgaruvchan tok zanjirida kuchlanish rezonansi qanday shartda ro'y beradi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Induktiv qarshilik X_L = ωL va sig'im qarshiligi X_C = 1/(ωC) tenglashganda reaktiv qarshilik nolga teng bo'lib, tok rezonansi yuzaga keladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "ωL = 1 / (ωC)",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "R = ωL",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "R = 1 / (ωC)",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "ωL = 2R",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Logarifmik dekrementi δ = 0,01 bo'lgan tizim energiyasi 2 marta kamayishi uchun tizim taxminan necha marta to'liq tebranishi kerak?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 3,
+          "solution": "Energiya E ~ A² ~ e^(-2δN). E₀/E = 2 => 2δN = ln 2 ≈ 0,693 => N = 0,693 / (2·0,01) ≈ 34,7 ≈ 35 marta.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "35 marta",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "69 marta",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "100 marta",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "17 marta",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Turg'un to'lqin qanday to'lqinlarning qo'shilishi (interferensiyasi) natijasida hosil bo'ladi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 1,
+          "solution": "Turg'un to'lqin bir xil amplituda va chastotaga ega bo'lib, bir to'g'ri chiziq bo'ylab qarama-qarshi yo'nalishda tarqalayotgan ikki to'lqinning ustma-ust tushishidan hosil bo'ladi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Qarama-qarshi tarqaluvchi ikki bir xil to'lqin",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Chastotalari har xil ikki to'lqin",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Bir yo'nalishdagi ikki bo'ylama to'lqin",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Doimo faqat elektromagnit to'lqinlar",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Turg'un to'lqinda ikkita qo'shni tugun (yoki ikkita qo'shni do'nglik) orasidagi masofa to'lqin uzunligi λ ga qanday bog'langan?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "Turg'un to'lqinda qo'shni tugunlar orasidagi masofa ham, qo'shni do'ngliklar orasidagi masofa ham yarim to'lqin uzunligiga (λ/2) teng.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "λ / 4",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "λ / 2",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "λ",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "2λ",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Yassi chopar tovush to'lqinining tenglamasi ξ = 60·cos(1800t - 5,3x) µm (t — s, x — m) bo'lsa, to'lqinning tarqalish tezligi taxminan nimaga teng?",
+          "answer_type": "choice",
+          "correct_answer": "B",
+          "difficulty": 2,
+          "solution": "ω = 1800 rad/s va to'lqin soni k = 5,3 m⁻¹. Faza tezligi v = ω / k = 1800 / 5,3 ≈ 339,6 ≈ 340 m/s.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "180 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "B",
+              "text": "340 m/s",
+              "is_correct": true
+            },
+            {
+              "label": "C",
+              "text": "680 m/s",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "1500 m/s",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Elektromagnit to'lqinda elektr (E) va magnit (H) maydon vektorlarining energiya oqimi zichligi qaysi vektor bilan ifodalanadi?",
+          "answer_type": "choice",
+          "correct_answer": "A",
+          "difficulty": 2,
+          "solution": "Elektromagnit to'lqin tashiyotgan energiya oqimi zichligi Umov–Poynting vektori S = [E × H] bilan tavsiflanadi.",
+          "choices": [
+            {
+              "label": "A",
+              "text": "Umov–Poynting vektori (S = [E, H])",
+              "is_correct": true
+            },
+            {
+              "label": "B",
+              "text": "Lorens vektori",
+              "is_correct": false
+            },
+            {
+              "label": "C",
+              "text": "Bio–Savar vektori",
+              "is_correct": false
+            },
+            {
+              "label": "D",
+              "text": "Kulon vektori",
+              "is_correct": false
+            }
+          ]
+        },
+        {
+          "text": "Garmonik tebranayotgan nuqtaning maksimal siljishi A = 0,1 m, maksimal tezligi esa v_max = 0,2 m/s. Nuqtaning maksimal tezlanishini (m/s² da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "0.4",
+          "unit": "m/s²",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "ω = v_max / A = 0,2 / 0,1 = 2 rad/s. Maksimal tezlanish a_max = ω²·A = 2² · 0,1 = 0,4 m/s².",
+          "choices": []
+        },
+        {
+          "text": "Tebranish konturi C = 5 µF kondensator va L = 0,2 H g'altakdan iborat. Kondensator qoplamalaridagi maksimal kuchlanish U₀ = 90 V bo'lsa, konturdagi maksimal tok kuchini (Amperda) hisoblang.",
+          "answer_type": "numeric",
+          "correct_answer": "0.45",
+          "unit": "A",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "To'liq energiya saqlanishidan C·U₀²/2 = L·I₀²/2, demak I₀ = U₀·√(C/L) = 90·√(5·10⁻⁶ / 0,2) = 0,45 A.",
+          "choices": []
+        },
+        {
+          "text": "Mayatnikning so'nuvchi tebranishlar amplitudasi 5 minut davomida 2 marta kamaydi. Boshlang'ich vaqtdan necha minut o'tgach amplituda 8 marta kamayadi?",
+          "answer_type": "numeric",
+          "correct_answer": "15",
+          "unit": "min",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "A(t) = A₀·e^(-δt). Amplitudaning 2 marta kamayishi 5 min vaqt olsa, 8 = 2³ marta kamayishi uchun 3 · 5 = 15 min kerak bo'ladi.",
+          "choices": []
+        },
+        {
+          "text": "Davri T = 0,01 s bo'lgan to'lqin to'g'ri chiziq bo'ylab v = 40 m/s tezlik bilan tarqalmoqda. Fazalar farqi Δφ = 3π/2 rad bo'lgan ikki nuqta orasidagi masofani (metrda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "0.3",
+          "unit": "m",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "To'lqin uzunligi λ = v·T = 40 · 0,01 = 0,4 m. Δx = (Δφ / 2π)·λ = 0,75 · 0,4 = 0,3 m.",
+          "choices": []
+        },
+        {
+          "text": "To'lqin v = 10 m/s tezlik va T = 0,2 s davr bilan tarqalmoqda. Fazalar farqi Δφ = π rad ga teng bo'lgan ikki nuqta orasidagi eng kichik masofani (metrda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "1",
+          "unit": "m",
+          "numeric_tolerance": 0.01,
+          "difficulty": 1,
+          "solution": "To'lqin uzunligi λ = v·T = 10 · 0,2 = 2 m. Fazalar farqi π bo'lgan nuqtalar orasidagi masofa Δx = λ/2 = 1 m.",
+          "choices": []
+        },
+        {
+          "text": "Massasi m = 25 g bo'lgan moddiy nuqtaning tebranish tenglamasi x = 0,05·sin(3πt) (m). Siljish x = 4 cm ga teng bo'lganda qaytaruvchi elastiklik kuchining modulini (mN da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "88.8",
+          "unit": "mN",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "ω = 3π rad/s, x = 0,04 m. Elastiklik kuchi F = m·ω²·x = 0,025 · (9π²) · 0,04 ≈ 0,0888 N = 88,8 mN.",
+          "choices": []
+        },
+        {
+          "text": "Amplitudasi A = 50 mm va davri T = 2 s bo'lgan garmonik tebranishda (φ₀ = 0) muvozanat holatidan x = 25 mm siljigan nuqtaning tezligi modulini (mm/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "136",
+          "unit": "mm/s",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "ω = 2π/T = π rad/s. v = ω·√(A² - x²) = π·√(50² - 25²) = 25√3·π ≈ 136 mm/s.",
+          "choices": []
+        },
+        {
+          "text": "Garmonik tebranishda amplituda A = 2 cm, siklik chastota ω = 4 s⁻¹ va boshlang'ich momentda tezlik maksimal (x = A·sin(ωt)). t = T/12 vaqtdagi siljishni (cm da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "1",
+          "unit": "cm",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "ωt = (2π/T)·(T/12) = π/6. Demak, x = 2·sin(π/6) = 2 · 0,5 = 1 cm.",
+          "choices": []
+        },
+        {
+          "text": "Massasi m = 0,1 kg jism bikrligi k = 25 N/m prujinaga osilib suyuqlikka tushirilgan. Logarifmik dekrement δ = 0,004 bo'lsa, amplituda 2 marta kamayishi uchun jism taxminan nechta to'liq tebranish qiladi?",
+          "answer_type": "numeric",
+          "correct_answer": "173",
+          "unit": "",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "A₀/A = e^(Nδ) = 2 => N = ln(2) / δ = 0,693 / 0,004 ≈ 173,3 ≈ 173 marta.",
+          "choices": []
+        },
+        {
+          "text": "Tebranish manbaidan l₁ = 12 m va l₂ = 14,7 m masofalarda yotgan ikki nuqtaning fazalar farqi Δφ = 3π/2 rad, manba davri esa T = 0,01 s. Muhitda to'lqin tarqalish tezligini (m/s da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "360",
+          "unit": "m/s",
+          "numeric_tolerance": 0.01,
+          "difficulty": 2,
+          "solution": "Δl = 14,7 - 12 = 2,7 m. Δφ = 2π·Δl/λ => λ = 2,7 / 0,75 = 3,6 m. Tezlik v = λ / T = 3,6 / 0,01 = 360 m/s.",
+          "choices": []
+        },
+        {
+          "text": "Chastotasi ν = 200 Hz, amplitudasi A = 4 mm va tezligi v = 300 m/s bo'lgan yassi tovush to'lqini x = A·cos(2π(νt - x/λ)) qonuni bilan tarqalmoqda. t = 0,1 s vaqtda manbadan x = 1 m masofadagi nuqta siljishini (mm da) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "-2",
+          "unit": "mm",
+          "numeric_tolerance": 0.02,
+          "difficulty": 3,
+          "solution": "λ = v/ν = 300/200 = 1,5 m. Faza = 2π(200·0,1 - 1/1,5) = 2π(20 - 2/3) = 40π - 4π/3. ξ = 4·cos(-4π/3) = 4·(-0,5) = -2 mm.",
+          "choices": []
+        },
+        {
+          "text": "Chastotasi ν = 25 Hz va tezligi v = 15 m/s bo'lgan elastik to'lqinda bir-biridan Δx = 15 cm masofadagi nuqtalarning fazalar farqini (radianda) toping.",
+          "answer_type": "numeric",
+          "correct_answer": "1.57",
+          "unit": "rad",
+          "numeric_tolerance": 0.02,
+          "difficulty": 2,
+          "solution": "λ = v / ν = 15 / 25 = 0,6 m. Δφ = 2π · 0,15 / 0,6 = π/2 ≈ 1,57 rad.",
+          "choices": []
+        },
+        {
+          "text": "Xalqaro birliklar tizimida (SI) tebranish chastotasining o'lchov birligi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Gers",
+          "difficulty": 1,
+          "solution": "SI tizimida chastota birligi nemis fizigi Genrix Gers sharafiga Gers (Hz) deb ataladi. 1 Hz = 1 s⁻¹.",
+          "choices": []
+        },
+        {
+          "text": "Tashqi majburlovchi kuch chastotasi tebranma tizimning xususiy chastotasiga teng bo'lganda amplitudaning keskin ortish hodisasi nima deb ataladi?",
+          "answer_type": "text",
+          "correct_answer": "Rezonans",
+          "difficulty": 1,
+          "solution": "Majburiy tebranishlarda tashqi davriy ta'sir chastotasi tizimning xususiy chastotasi bilan mos tushganda amplituda keskin ortadi — bu hodisa rezonans deyiladi.",
+          "choices": []
+        },
+        {
+          "text": "Tebranish yo'nalishi to'lqinning tarqalish yo'nalishiga perpendikulyar bo'lgan to'lqinlar qanday to'lqinlar deyiladi?",
+          "answer_type": "text",
+          "correct_answer": "Ko'ndalang",
+          "difficulty": 1,
+          "solution": "Zarrachalarning tebranishi to'lqin tarqalish yo'nalishiga tik bo'lsa ko'ndalang to'lqin, parallel bo'lsa bo'ylama to'lqin deyiladi.",
+          "choices": []
+        },
+        {
+          "text": "Tebranish yo'nalishi to'lqinning tarqalish yo'nalishi bilan bir xil (parallel) bo'lgan to'lqinlar qanday to'lqinlar deyiladi?",
+          "answer_type": "text",
+          "correct_answer": "Bo'ylama",
+          "difficulty": 1,
+          "solution": "Havodagi tovush to'lqinlari kabi zarrachalar tebranishi to'lqin tarqalish yo'nalishi bo'ylab sodir bo'ladigan to'lqinlar bo'ylama to'lqinlar deyiladi.",
+          "choices": []
+        }
+      ]
+    }
+  ]
+}
